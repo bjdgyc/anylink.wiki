@@ -70,7 +70,7 @@
 
 ## 2.7、SSH工具
 
-<a href="/archives/550.html" target="_blank">**MobaXterm**</a>
+<a href="https://yangpin.link/archives/550.html" target="_blank">**MobaXterm**</a>
 
 # 三、安装VyOS
 
@@ -78,7 +78,7 @@
 
 **如果你不会使用VMware安装vyos系统，请先查看如下教程。**
 
-<a href="/archives/1505.html" target="_blank">**【Vyos-开源篇-1】- VMware安装vyos虚拟机**</a>
+<a href="https://yangpin.link/archives/1505.html" target="_blank">**【Vyos-开源篇-1】- VMware安装vyos虚拟机**</a>
 
 ## 3.2、基础配置
 
@@ -477,7 +477,9 @@ iptables_nat = false
 <p style="font-family: '黑体', 'SimSun', sans-serif; color: red; font-size: 1.2em; font-weight: bold;">说明：VyOS不开启NAT方式就是下面的命令不配置。</p>
 
 ~~set nat source rule 1000 outbound-interface name 'eth0'~~
+
 ~~set nat source rule 1000 source address '100.64.64.0/24'~~
+
 ~~set nat source rule 1000 translation address 'masquerade'~~
 
 ## 7.3、华为交换机添加静态路由
@@ -521,7 +523,9 @@ iptables_nat = false
 <p style="font-family: '黑体', 'SimSun', sans-serif; color: red; font-size: 1.2em; font-weight: bold;">说明：VyOS不开启NAT方式就是下面的命令不配置。</p>
 
 ~~set nat source rule 1000 outbound-interface name 'eth0'~~
+
 ~~set nat source rule 1000 source address '100.64.64.0/24'~~
+
 ~~set nat source rule 1000 translation address 'masquerade'~~
 
 ## 8.3、客户端虚拟IP
@@ -590,7 +594,9 @@ iptables_nat = false
 <p style="font-family: '黑体', 'SimSun', sans-serif; color: red; font-size: 1.2em; font-weight: bold;">说明：VyOS不开启NAT方式就是下面的命令不配置。</p>
 
 ~~set nat source rule 1000 outbound-interface name 'eth0'~~
+
 ~~set nat source rule 1000 source address '100.64.64.0/24'~~
+
 ~~set nat source rule 1000 translation address 'masquerade'~~
 
 ## 9.4、网络模式
