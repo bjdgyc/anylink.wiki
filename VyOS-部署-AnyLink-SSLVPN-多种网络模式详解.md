@@ -1,1 +1,1 @@
-<a href="https://github.com/bjdgyc/anylink" target="_blank">点击这里访问 AnyLink 项目</a>
+[点击这里访问 AnyLink 项目](https://github.com/bjdgyc/anylink)
