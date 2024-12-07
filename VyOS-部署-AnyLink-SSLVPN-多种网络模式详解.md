@@ -18,8 +18,6 @@
 
 ## 2.1、vyos镜像
 
-<a href="https://ghfast.yydy.link:2023/https://github.com/vyos/vyos-nightly-build/releases/download/1.5-rolling-202408250024/vyos-1.5-rolling-202408250024-generic-amd64.iso" target="_blank">vyos-1.5-rolling-202408250024-generic-amd64.iso</a>
-
 <a href="https://pan.yydy.link:2023/d/share/vyos/rolling/vyos-1.5-rolling-202408250024-generic-amd64.iso" target="_blank">vyos-1.5-rolling-202408250024-generic-amd64.iso</a>
 
 ## 2.2、anylink服务端
