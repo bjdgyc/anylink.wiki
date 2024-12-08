@@ -671,7 +671,7 @@ sudo systemctl restart anylink
 
 **通用**
 
-![yydy_2024-08-26_00-10-39](https://yangpin.link/upload/2024/08/yydy_2024-08-26_00-10-39.webp)
+![yydy_2024-09-19_17-34-40](https://yangpin.link/upload/2024/09/yydy_2024-09-19_17-34-40.webp)
 
 **DNS说明**
 
