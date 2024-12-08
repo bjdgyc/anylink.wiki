@@ -2,7 +2,7 @@
 
 ## 本期将详细介绍不同网络模式的配置方式，包括以下（tun模式：开启iptables_nat、不开启iptables_nat、arp代理；桥接模式：macvtap）。
 
-### 博主官方博客: https://yangpin.link
+### 本篇文章博主的官方博客: https://yangpin.link
 
 # 一、项目来源
 
